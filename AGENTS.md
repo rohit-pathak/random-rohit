@@ -11,6 +11,10 @@ Personal blog and playground for random experiments and research ([randomrohit.c
 
 The site deploys to Netlify as an SPA (`netlify.toml` redirects everything to `index.html`).
 
+## Git workflow
+
+This site is live, so never commit to `main`. Cut a branch from an up-to-date `main`, push it, and open a PR. Netlify builds a preview for each PR. Rohit checks it and merges.
+
 ## Stack
 
 - Angular 22: standalone components, zoneless (`provideZonelessChangeDetection`), signals everywhere
